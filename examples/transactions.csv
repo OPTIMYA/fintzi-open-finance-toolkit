@@ -1,0 +1,4 @@
+date,description,amount,currency
+2026-01-01,"Example, income",100.00,USD
+2026-01-02,Example expense,-25.50,USD
+2026-01-03,Otro ejemplo,1000,COP
