@@ -16,4 +16,4 @@ node --test
 The output file must be new. Input fields: `date,description,amount,currency`.
 Dates use YYYY-MM-DD. Amounts use a dot and at most two decimal places. Currency codes use three letters. Output amounts are decimal strings with two places. CSV supports quoted fields and escaped quotes.
 
-`src/cli.js` handles files and errors. `src/core.js` validates input and generates the result. Examples are synthetic. Licensing is pending an owner decision before public distribution.
+`src/cli.js` handles files and errors. `src/core.js` validates input and generates the result. Examples are synthetic. Licensed under [MIT](LICENSE).
